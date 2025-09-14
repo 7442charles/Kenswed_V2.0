@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenswed College | COURSES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f7fafc;
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+    
+    <!-- Information Bar -->
+    <div class="bg-[#B91C1C] text-white py-2">
+        <div class="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm">
+            
+            <!-- Support button (hidden on mobile, visible md+) -->
+            <div class="hidden md:flex items-center space-x-2">
+            <span>Have any questions?</span>
+            <button class="bg-white text-[#B91C1C] font-semibold px-4 py-1  transition-colors duration-200">
+                Talk to support now!
+            </button>
+            </div>
+
+            <!-- Phone & Email -->
+            <div class="flex items-center space-x-4">
+                <div class="flex items-center">
+                    <!-- Phone icon visible only on desktop -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="hidden md:inline h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd"
+                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.037 11.037 0 006.103 6.103l.774-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.292 18 4.381 15.688 2.593 12.553 1.258 10.261 1 8.794 1 7.333V5a1 1 0 011-1z"
+                        clip-rule="evenodd" />
+                    </svg>
+                    <span>+254 790 140 509</span>
+                </div>
+
+                <div class="flex items-center">
+                    <!-- Email icon visible only on desktop -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="hidden md:inline h-4 w-4 mr-1" viewBox="0 0 20 20" fill="currentColor">
+                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                    </svg>
+                    <span>info@kenswedtvtc.co.ke</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="bg-white shadow-lg relative z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center py-2">
+            <!-- Logo -->
+            <div class="flex items-center">
+            <img src="Assets/images/Kenswed_logo.png" alt="Kenswed College Logo"
+                class="w-18 h-18 sm:w-18 sm:h-18"
+                onerror="this.onerror=null; this.src='https://placehold.co/48x48/B91C1C/ffffff?text=Logo';">
+            </div>
+
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center space-x-6">
+            <a href="#" class="text-black hover:text-red-700">Home</a>
+
+            <div class="relative group">
+                <button class="flex items-center gap-1 text-black hover:text-red-700">
+                About Us <span class="text-xs">▼</span>
+                </button>
+                <div class="absolute left-0 mt-2 w-40 bg-white shadow-lg rounded-md hidden group-hover:block">
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Our Story</a>
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Mission</a>
+                </div>
+            </div>
+
+            <div class="relative group">
+                <button class="flex items-center gap-1 text-black hover:text-red-700">
+                Admissions <span class="text-xs">▼</span>
+                </button>
+                <div class="absolute left-0 mt-2 w-44 bg-white shadow-lg rounded-md hidden group-hover:block">
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">How to Apply</a>
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Scholarships</a>
+                </div>
+            </div>
+
+            <div class="relative group">
+                <button class="flex items-center gap-1 text-black hover:text-red-700">
+                Departments <span class="text-xs">▼</span>
+                </button>
+                <div class="absolute left-0 mt-2 w-44 bg-white shadow-lg rounded-md hidden group-hover:block">
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">ICT</a>
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Hospitality</a>
+                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Business</a>
+                </div>
+            </div>
+
+            <a href="#" class="text-black hover:text-red-700">Student Life</a>
+            <a href="#" class="text-black hover:text-red-700">Examinations</a>
+            <a href="#" class="text-black hover:text-red-700">Contact Us</a>
+            </div>
+
+        <!-- Desktop Social Media -->
+        <div class="hidden md:flex bg-[#BF1F30] px-3 py-2 space-x-3">
+            <!-- Facebook -->
+            <a href="#">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" 
+                    class="w-5 h-5 filter invert" alt="Facebook">
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="#">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/whatsapp.svg" 
+                    class="w-5 h-5 filter invert" alt="WhatsApp">
+            </a>
+
+            <!-- Instagram -->
+            <a href="#">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" 
+                    class="w-5 h-5 filter invert" alt="Instagram">
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="#">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" 
+                    class="w-5 h-5 filter invert" alt="LinkedIn">
+            </a>
+
+            <!-- TikTok -->
+            <a href="#">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tiktok.svg" 
+                    class="w-5 h-5 filter invert" alt="TikTok">
+            </a>
+        </div>
+
+            <!-- Mobile Menu Icon -->
+            <div class="md:hidden">
+            <button id="menu-btn" class="text-black hover:text-red-700 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 hidden z-40"></div>
+    
+    <!-- Side Drawer Menu -->
+    <div id="side-drawer"
+    class="fixed top-0 left-0 w-64 h-full bg-white shadow-lg transform -translate-x-full transition-transform duration-300 z-50 flex flex-col">
+    
+    <!-- Header -->
+    <div class="flex items-center p-4 border-b">
+        <img src="Assets/images/Kenswed_logo.png" alt="Logo" class="w-18 h-18 rounded-full">
+        <button id="close-btn" class="ml-auto text-[#BF1F30] hover:text-red-700">✕</button>
+    </div>
+
+    <!-- Menu Links -->
+    <ul class="p-4 space-y-1 flex-1 overflow-y-auto">
+        <li>
+            <a href="#" class="flex items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition">
+            <i class="fas fa-home mr-2 text-red-600"></i> Home
+            </a>
+        </li>
+
+    <li>
+        <button class="w-full flex justify-between items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition dropdown-btn">
+        <span><i class="fas fa-info-circle mr-2 text-red-600"></i> About Us</span>
+        <i class="fas fa-chevron-down text-sm transition-transform duration-200"></i>
+        </button>
+        <ul class="ml-6 mt-1 hidden space-y-1 dropdown-menu">
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">Our Story</a></li>
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">Mission</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <button class="w-full flex justify-between items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition dropdown-btn">
+        <span><i class="fas fa-user-graduate mr-2 text-red-600"></i> Admissions</span>
+        <i class="fas fa-chevron-down text-sm transition-transform duration-200"></i>
+        </button>
+        <ul class="ml-6 mt-1 hidden space-y-1 dropdown-menu">
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">How to Apply</a></li>
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">Scholarships</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <button class="w-full flex justify-between items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition dropdown-btn">
+        <span><i class="fas fa-building mr-2 text-red-600"></i> Departments</span>
+        <i class="fas fa-chevron-down text-sm transition-transform duration-200"></i>
+        </button>
+        <ul class="ml-6 mt-1 hidden space-y-1 dropdown-menu">
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">ICT</a></li>
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">Hospitality</a></li>
+        <li><a href="#" class="block px-3 py-1.5 rounded text-gray-600 hover:bg-gray-100">Business</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#" class="flex items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition">
+        <i class="fas fa-users mr-2 text-red-600"></i> Student Life
+        </a>
+    </li>
+    <li>
+        <a href="#" class="flex items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition">
+        <i class="fas fa-clipboard-list mr-2 text-red-600"></i> Examinations
+        </a>
+    </li>
+    <li>
+        <a href="#" class="flex items-center px-3 py-2 rounded-lg text-gray-800 hover:bg-red-50 hover:text-red-700 transition">
+        <i class="fas fa-envelope mr-2 text-red-600"></i> Contact Us
+        </a>
+    </li>
+    </ul>
+
+
+    <!-- Footer with Social Icons & Credit -->
+    <div class="p-4 border-t mt-2">
+        <div class="flex justify-center space-x-4 mb-3 text-red-700">
+                <a href="#"><i class="fab fa-facebook-f text-xl text-[#BF1F30] hover:text-red-700"></i></a>
+                <a href="#"><i class="fab fa-whatsapp text-xl text-[#BF1F30] hover:text-red-700"></i></a>
+                <a href="#"><i class="fab fa-instagram text-xl text-[#BF1F30] hover:text-red-700"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in text-xl text-[#BF1F30] hover:text-red-700"></i></a>
+                <a href="#"><i class="fab fa-tiktok text-xl text-[#BF1F30] hover:text-red-700"></i></a>
+            </div>
+            <p class="text-center text-xs text-gray-500">
+            Developed by <a href="https://quickofficepointe.co.ke" target="_blank" class="hover:underline text-red-700">Quick Office Pointe</a>
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Hero Section -->
+    <section class="relative">
+        <!-- Top: Image + Overlay (70%) -->
+        <div class="h-[40vh] relative">
+            <img src="Assets/images/our_Courses.webp" alt="Courses background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+            <!-- Title -->
+            <div class="absolute inset-0 flex items-center justify-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white uppercase tracking-wide">
+                Our Courses
+            </h2>
+            </div>
+        </div>
+
+        <div class="bg-white py-10 px-4">
+            <div class="flex flex-col space-y-4 md:flex-row md:space-y-0 md:space-x-6 justify-center">
+                
+                <!-- First two buttons (split 50% width on mobile) -->
+                <div class="flex w-full space-x-4 md:w-auto">
+                <a href="#apply"
+                    class="bg-[#BF1F30] text-white font-bold 
+                            px-4 py-3 md:px-8 md:py-5 
+                            w-1/2 md:w-auto rounded-md shadow-lg 
+                            hover:bg-red-700 transition text-center">
+                    APPLY NOW!
+                </a>
+                <a href="#mschool"
+                    class="bg-[#BF1F30] text-white text-lg font-bold 
+                            px-4 py-3 md:px-8 md:py-5 
+                            w-1/2 md:w-auto rounded-md shadow-lg 
+                            hover:bg-red-700 transition text-center">
+                    M-SCHOOL
+                </a>
+                </div>
+
+                <!-- Third button (full width on mobile) -->
+                <a href="#studentlife"
+                class="bg-[#BF1F30] text-white text-lg font-bold 
+                        px-4 py-3 md:px-12 md:py-5 
+                        w-full md:w-auto rounded-md shadow-lg 
+                        hover:bg-red-700 transition text-center">
+                STUDENT LIFE
+                </a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Departments Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">Our Departments</h2>
+                <p class="text-lg md:text-xl text-gray-600">
+                    Limitless Learning. More Possibilities just for you
+                </p>
+            </div>
+            
+            <!-- ICT Department - Row 1 (Image Right) -->
+            <div class="mb-16 md:mb-24 flex flex-col md:flex-row items-center md:space-x-12">
+                <div class="md:w-1/2 order-2 md:order-1 mt-8 md:mt-0">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-4">Information Communication Technology (ICT) Department</h3>
+                    <p class="text-gray-600 mb-6">
+                        The ICT Department provides secure, reliable, and innovative technology services to support communication, learning, and operations. We manage systems, networks, and digital solutions that drive efficiency, collaboration, and growth.
+                    </p>
+                    <div class="flex flex-col space-y-3 sm:flex-row sm:space-y-0 sm:space-x-4">
+                        <a href="#"
+                            class="w-full sm:w-auto px-6 py-3 bg-red-700 text-white font-semibold rounded-full shadow-lg hover:bg-red-800 transition-colors duration-300 text-center">
+                            VIEW COURSES
+                        </a>
+                        <a href="#"
+                            class="w-full sm:w-auto px-6 py-3 border border-red-700 text-red-700 font-semibold rounded-full shadow-lg hover:bg-red-100 transition-colors duration-300 text-center">
+                            APPLY TODAY >>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 order-1 md:order-2">
+                    <img src="Assets/images/computer_programming.png" alt="ICT Department" class="w-full h-auto rounded-lg shadow-xl">
+                </div>
+            </div>
+
+            <!-- ICT Department - Row 2 (Image Left) -->
+            <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                <div class="md:w-1/2">
+                    <img src="Assets/images/computer_programming.png" alt="ICT Department" class="w-full h-auto rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-4">Information Communication Technology (ICT) Department</h3>
+                    <p class="text-gray-600 mb-6">
+                        The ICT Department provides secure, reliable, and innovative technology services to support communication, learning, and operations. We manage systems, networks, and digital solutions that drive efficiency, collaboration, and growth.
+                    </p>
+                    <div class="flex flex-col space-y-3 sm:flex-row sm:space-y-0 sm:space-x-4">
+                        <a href="#"
+                            class="w-full sm:w-auto px-6 py-3 bg-red-700 text-white font-semibold rounded-full shadow-lg hover:bg-red-800 transition-colors duration-300 text-center">
+                            VIEW COURSES
+                        </a>
+                        <a href="#"
+                            class="w-full sm:w-auto px-6 py-3 border border-red-700 text-red-700 font-semibold rounded-full shadow-lg hover:bg-red-100 transition-colors duration-300 text-center">
+                            APPLY TODAY >>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OUR COURSES sECTION -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800">Our Courses</h2>
+                <p class="mt-2 text-lg text-gray-600">Kickstart your career with any of our courses!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Course Card 5 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 6 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Assets/images/computer_programming.png" alt="Computer Programming Course" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Programming</h3>
+                        <p class="text-sm text-black mb-4">Duration: <span class="text-red-600"> 4 Terms</span> </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                            Learn to code in just 4 terms! Our Computer Programming Course takes you from the basics to building real-world projects. Step by step, you'll gain practical skills in problem-solving, web development, and software design—ready to launch your career in tech.
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <button class="bg-[#BF1F30] text-white font-semibold px-4 py-2 rounded-md hover:bg-red-800 transition-colors duration-200 text-sm">APPLY NOW!</button>
+                            <button class="text-red-700 font-semibold px-4 py-2 rounded-md hover:underline transition-colors duration-200 text-sm border border-[#BF1F30]">READ MORE &gt;&gt;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <!-- Logo and Contact Info -->
+                <div class="col-span-1 lg:col-span-2">
+                    <img class="h-18 mb-4" src="Assets/images/Footer_logo.png" alt="Kenswed College Logo">
+                    <p class="flex items-center mb-2">
+                        <span class="mr-2"><img src="Assets/images/phone-svg.svg" 
+                                class="w-5 h-5 filter invert" alt="Facebook"></span> +254 790 148 509
+                    </p>
+                    <p class="flex items-center mb-4">
+                        <span class="mr-2"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" 
+                                class="w-5 h-5 filter invert" alt="Facebook"></span> info@kenswedvtc.co.ke
+                    </p>
+                    <div class="flex space-x-4 bg">
+                        <!-- Facebook -->
+                        <a href="#">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" 
+                                class="w-5 h-5 filter invert" alt="Facebook">
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="#">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/whatsapp.svg" 
+                                class="w-5 h-5 filter invert" alt="WhatsApp">
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="#">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" 
+                                class="w-5 h-5 filter invert" alt="Instagram">
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="#">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" 
+                                class="w-5 h-5 filter invert" alt="LinkedIn">
+                        </a>
+
+                        <!-- TikTok -->
+                        <a href="#">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tiktok.svg" 
+                                class="w-5 h-5 filter invert" alt="TikTok">
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:underline">Kenswed Org</a></li>
+                        <li><a href="#" class="hover:underline">About Us</a></li>
+                        <li><a href="#" class="hover:underline">Contact Us</a></li>
+                        <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Resources -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:underline">Our Courses</a></li>
+                        <li><a href="#" class="hover:underline">Student Life</a></li>
+                        <li><a href="#" class="hover:underline">Gallery</a></li>
+                        <li><a href="#" class="hover:underline">Downloads</a></li>
+                        <li><a href="#" class="hover:underline">Admissions</a></li>
+                    </ul>
+                </div>
+                
+                <!-- News & Media -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">News & Media</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:underline">Our Alumni</a></li>
+                        <li><a href="#" class="hover:underline">Our partners</a></li>
+                        <li><a href="#" class="hover:underline">News & Blogs</a></li>
+                        <li><a href="#" class="hover:underline">Our Intakes</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="mt-12 pt-8 relative">
+                <!-- Line -->
+                <div class="w-full h-20 overflow-hidden">
+                    <img src="Assets/images/footer_HR.svg" class="w-full" alt="">
+                </div>
+
+                <!-- Copyright -->
+                <p class="text-sm text-center mt-8">
+                    &copy; 2025 Copyright: KENSWED COLLEGE | Developed By 
+                    <a href="https://quickofficepointe.co.ke" target="_blank" class="underline hover:text-gray-300">
+                        Quick office Pointe
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Assets/JS/drawer.js"></script>
+</body>
+</html>
